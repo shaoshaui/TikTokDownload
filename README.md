@@ -288,3 +288,12 @@ https://user-images.githubusercontent.com/40727745/12c21d55-b629-485a-b904-54d86
 ## ⚖️ 免责声明/Disclaimer
 
 此项目不出售、共享、加密、上传、研究任何个人信息。此项目及其相关代码仅供学习与研究使用，不构成任何明示或暗示的保证。使用者因使用此项目及其代码可能造成的任何形式的损失，作者不承担任何责任。
+
+## 公众号
+
+<p align="center">
+  <img src="docs/readme-assets/wechat-official-account.png" alt="江湖事真有趣公众号二维码" width="420" />
+</p>
+
+<p align="center"><strong>关注公众号 江湖事真有趣</strong></p>
+<p align="center">本公众号只作为本人的额外联系方式，不作为知识分享</p>
